@@ -1,0 +1,291 @@
+{
+ "counts": {
+  "pylibraft_classes": 10,
+  "pylibraft_constants": 2,
+  "pylibraft_functions": 52,
+  "pylibraft_modules": 24
+ },
+ "pylibraft_upstream": {
+  "classes": {
+   "CudaStreamProtocolObj": [
+    "tests.test_handle"
+   ],
+   "DeviceResources": [
+    "common.handle."
+   ],
+   "DeviceResourcesSNMG": [
+    "common.handle."
+   ],
+   "Handle": [
+    "common.handle."
+   ],
+   "Stream": [
+    "common.cuda."
+   ],
+   "TestEigsh": [
+    "tests.test_sparse"
+   ],
+   "TestSvds": [
+    "tests.test_sparse"
+   ],
+   "ai_wrapper": [
+    "common.ai_wrapper"
+   ],
+   "cai_wrapper": [
+    "common.cai_wrapper"
+   ],
+   "device_ndarray": [
+    "common.device_ndarray"
+   ]
+  },
+  "constants": {
+   "DOC_STRINGS": "tests.test_doctests",
+   "SUPPORTED_OUTPUT_TYPES": "config"
+  },
+  "functions": {
+   "_find_doctests_in_obj": [
+    "tests.test_doctests"
+   ],
+   "_is_public_name": [
+    "tests.test_doctests"
+   ],
+   "_name_in_all": [
+    "tests.test_doctests"
+   ],
+   "auto_convert_output": [
+    "common.outputs",
+    "common.outputs"
+   ],
+   "auto_sync_handle": [
+    "common.handle."
+   ],
+   "conv": [
+    "common.outputs",
+    "common.outputs"
+   ],
+   "convert_to_cai_type": [
+    "common.outputs",
+    "common.outputs"
+   ],
+   "convert_to_cupy": [
+    "common.outputs",
+    "common.outputs"
+   ],
+   "convert_to_torch": [
+    "common.outputs",
+    "common.outputs"
+   ],
+   "cuda_interruptible": [
+    "common.interruptible."
+   ],
+   "cuda_yield": [
+    "common.interruptible."
+   ],
+   "device_matrix_view": [
+    "common.mdspan.",
+    "common.mdspan.",
+    "common.mdspan.",
+    "common.mdspan.",
+    "common.mdspan.",
+    "common.mdspan.",
+    "common.mdspan.",
+    "common.mdspan.",
+    "common.mdspan."
+   ],
+   "do_cols_match": [
+    "common.input_validation",
+    "common.input_validation"
+   ],
+   "do_dtypes_match": [
+    "common.input_validation",
+    "common.input_validation"
+   ],
+   "do_rows_match": [
+    "common.input_validation",
+    "common.input_validation"
+   ],
+   "do_shapes_match": [
+    "common.input_validation",
+    "common.input_validation"
+   ],
+   "eigsh": [
+    "sparse.linalg.lanczos."
+   ],
+   "extern": [
+    "sparse.linalg.lanczos.",
+    "sparse.linalg.lanczos.",
+    "sparse.linalg.svds.",
+    "sparse.linalg.svds.",
+    "sparse.linalg.svds.",
+    "common.handle.",
+    "random.rmat_rectangular_generator."
+   ],
+   "gen_cai": [
+    "tests.test_config",
+    "tests.test_config"
+   ],
+   "generate_theta": [
+    "tests.test_handle",
+    "tests.test_handle",
+    "tests.test_random",
+    "tests.test_random"
+   ],
+   "host_matrix_view": [
+    "common.mdspan.",
+    "common.mdspan.",
+    "common.mdspan.",
+    "common.mdspan.",
+    "common.mdspan.",
+    "common.mdspan.",
+    "common.mdspan.",
+    "common.mdspan.",
+    "common.mdspan."
+   ],
+   "import_warn_": [
+    "common.outputs",
+    "common.outputs"
+   ],
+   "is_c_contiguous": [
+    "common.input_validation",
+    "common.input_validation"
+   ],
+   "lanczos_solver_config": [
+    "sparse.linalg.lanczos.",
+    "sparse.linalg.lanczos."
+   ],
+   "no_conversion": [
+    "common.outputs",
+    "common.outputs"
+   ],
+   "optional": [
+    "common.mdspan."
+   ],
+   "rmat": [
+    "random.rmat_rectangular_generator."
+   ],
+   "run_roundtrip_test_for_mdspan": [
+    "common.mdspan."
+   ],
+   "send_ctrl_c": [
+    "tests.test_z_interruptible",
+    "tests.test_z_interruptible"
+   ],
+   "set_output_as": [
+    "config",
+    "config"
+   ],
+   "shaped_random": [
+    "tests.test_sparse",
+    "tests.test_sparse"
+   ],
+   "svds": [
+    "sparse.linalg.svds."
+   ],
+   "synchronize": [
+    "common.interruptible."
+   ],
+   "test_auto_convert_output": [
+    "tests.test_config",
+    "tests.test_config"
+   ],
+   "test_basic_accessors": [
+    "tests.test_cai_wrapper",
+    "tests.test_cai_wrapper"
+   ],
+   "test_basic_attributes": [
+    "tests.test_device_ndarray",
+    "tests.test_device_ndarray"
+   ],
+   "test_docstring": [
+    "tests.test_doctests",
+    "tests.test_doctests"
+   ],
+   "test_empty": [
+    "tests.test_device_ndarray",
+    "tests.test_device_ndarray"
+   ],
+   "test_handle_accepts_cuda_stream_protocol": [
+    "tests.test_handle",
+    "tests.test_handle"
+   ],
+   "test_handle_external_stream": [
+    "tests.test_handle",
+    "tests.test_handle"
+   ],
+   "test_handle_rejects_invalid_stream": [
+    "tests.test_handle",
+    "tests.test_handle"
+   ],
+   "test_mdspan_serializer": [
+    "tests.test_mdspan_serializer",
+    "tests.test_mdspan_serializer"
+   ],
+   "test_rmat": [
+    "tests.test_random",
+    "tests.test_random"
+   ],
+   "test_rmat_exception": [
+    "tests.test_random",
+    "tests.test_random"
+   ],
+   "test_rmat_valueerror": [
+    "tests.test_random",
+    "tests.test_random"
+   ],
+   "test_should_cancel_via_interruptible": [
+    "tests.test_z_interruptible",
+    "tests.test_z_interruptible"
+   ],
+   "test_should_cancel_via_python": [
+    "tests.test_z_interruptible",
+    "tests.test_z_interruptible"
+   ],
+   "test_should_wait_no_interrupt": [
+    "tests.test_z_interruptible",
+    "tests.test_z_interruptible"
+   ],
+   "test_should_wait_no_yield": [
+    "tests.test_z_interruptible",
+    "tests.test_z_interruptible"
+   ],
+   "test_stream_has_cuda_stream_protocol": [
+    "tests.test_handle",
+    "tests.test_handle"
+   ],
+   "test_version_constants_are_populated": [
+    "tests.test_version",
+    "tests.test_version"
+   ],
+   "wrap_array": [
+    "common.cai_wrapper",
+    "common.cai_wrapper"
+   ]
+  },
+  "modules": [
+   "_version",
+   "config",
+   "sparse.linalg.lanczos.",
+   "sparse.linalg.svds.",
+   "common.ai_wrapper",
+   "common.cai_wrapper",
+   "common.cuda.",
+   "common.device_ndarray",
+   "common.handle.",
+   "common.input_validation",
+   "common.interruptible.",
+   "common.mdspan.",
+   "common.outputs",
+   "random.rmat_rectangular_generator.",
+   "tests.test_cai_wrapper",
+   "tests.test_config",
+   "tests.test_device_ndarray",
+   "tests.test_doctests",
+   "tests.test_handle",
+   "tests.test_mdspan_serializer",
+   "tests.test_random",
+   "tests.test_sparse",
+   "tests.test_version",
+   "tests.test_z_interruptible"
+  ]
+ }
+}
